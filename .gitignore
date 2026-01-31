@@ -1,0 +1,104 @@
+# =========================
+# dft-lambda-consistency
+# .gitignore (LaTeX + repo hygiene)
+# =========================
+
+# --- OS / editor noise ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# --- Python / virtualenv (in case tools/scripts are used) ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- General build / logs ---
+*.log
+*.tmp
+*.bak
+
+# =========================
+# LaTeX build artifacts (global)
+# =========================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.brf
+*.fdb_latexmk
+*.fls
+*.fmt
+*.lof
+*.lot
+*.nav
+*.out
+*.run.xml
+*.snm
+*.synctex.gz
+*.toc
+*.xdv
+
+# Biblatex/biber extras
+*.bib.bak
+*.bbl.bak
+*.blg.bak
+
+# Latexmk
+latexmk.out
+latexmkrc
+
+# =========================
+# Project-specific: paper/ build artifacts
+# =========================
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.fdb_latexmk
+paper/*.fls
+paper/*.log
+paper/*.synctex.gz
+paper/*.toc
+paper/*.out
+paper/*.run.xml
+paper/*.bcf
+paper/*.nav
+paper/*.snm
+
+# Backup files in paper/
+paper/*.tex.bak
+paper/*.tex~
+paper/*.tex.bak.*
+paper/abstract.tex.bak
+paper/lambda-as-consistency-condition.tex.bak
+
+# If you do not want to version generated PDFs, uncomment the next line:
+# paper/*.pdf
+
+# =========================
+# Optional: latexmk intermediate directories (rare)
+# =========================
+paper/_minted*/
+_minted*/
+
+# =========================
+# Optional: release artifacts / scratch (if you add later)
+# =========================
+scratch/
+outputs/
+dist/
+build/
+
